@@ -1,51 +1,50 @@
-# Nakládání se srážkovými vodami v urbanizovaném území
-**Rainwater Management in Urban Areas**
+# Rainwater Management in Urban Areas
+*Nakládání se srážkovými vodami v urbanizovaném území*
 
-Diplomová práce · Bc. Aleš Haška · Vysoké učení technické v Brně, Fakulta stavební,
-Ústav vodního hospodářství obcí · vedoucí práce doc. Ing. Jaroslav Raclavský, Ph.D. · Brno 2023
+Master's thesis · Bc. Aleš Haška · Brno University of Technology, Faculty of Civil Engineering,
+Institute of Municipal Water Management · Supervisor: doc. Ing. Jaroslav Raclavský, Ph.D. · Brno 2023
 
-📄 Plný text práce: [Závěrečné práce VUT – detail 143693](https://www.vut.cz/studenti/zav-prace/detail/143693)
+📄 Full text (in Czech): [BUT theses – detail 143693](https://www.vut.cz/studenti/zav-prace/detail/143693)
 
-## Abstrakt
-Diplomová práce se zaměřuje na problematiku nakládání s dešťovými vodami v urbanizovaném území
-se zaměřením na vegetační střechy. Je zde publikováno testování skladeb vegetačních střech
-v experimentálním centru DERIC. Práce vysvětluje, jak konkrétní skladby vegetačních střech zadávat
-do LID (Low Impact Development) modulu programu SWMM (Storm Water Management Model). Pro každou
-skladbu byly sestaveny parametry s největší shodou s naměřenými daty; dvě vybrané skladby byly
-implementovány do srážko-odtokového modelu konkrétního území. Pro tento model byla pomocí jazyka
-Python vygenerována nová dílčí povodí a následně byla analyzována redukce odtoku ze zájmového území.
+🇨🇿 Czech version of this repository: branch [`cesky`](../../tree/cesky)
 
 ## Abstract
-The thesis focuses on stormwater management in urban areas with a focus on vegetated (green) roofs.
-It presents testing of green-roof compositions at the DERIC experimental centre, explains how to
-enter them into the LID module of SWMM, calibrates LID parameters against measured runoff, and
-applies two compositions to an existing rainfall-runoff model whose sub-catchments were regenerated
-with Python. Runoff reduction from the area of interest is then analysed.
+The thesis focuses on stormwater management in urban areas, with a focus on green (vegetated) roofs.
+It presents the testing of green-roof compositions at the DERIC experimental centre, where they are
+tested to refine existing knowledge of how green roofs behave in real conditions, and summarises the
+current knowledge of green-roof compositions. It explains how to enter these compositions into the
+LID (Low Impact Development) module of SWMM (Storm Water Management Model). For each roof composition,
+parameters were compiled that gave the best agreement between simulation and measured data. After a
+satisfactory match, two compositions were selected and applied to a specific area. A rainfall-runoff
+model of that area already existed from a previous research project, but new sub-catchments had to be
+generated for it; this was done in Python. Runoff reduction from the area of interest was then analysed.
 
-**Klíčová slova / Keywords:** vegetační střechy, SWMM, modrozelená infrastruktura, LID, DERIC, Python
+**Keywords:** green roof, SWMM, blue-green infrastructure, LID, DERIC, Python
 
-## Obsah repozitáře
-| Cesta | Popis |
+## Repository contents
+| Path | Description |
 |---|---|
-| `code/01–04_*.py` | Skripty z Přílohy 4 – převod GeoJSON (parcely, budovy) do sekcí vstupního souboru SWMM (`[POLYGONS]`, `[INFILTRATION]`, `[SUBCATCHMENTS]`, `[SUBAREAS]`) |
-| `code/05_graf_kalibrace.py` | Vykreslení měřeného vs. simulovaného odtoku (Plotly), kap. 4.2.4 |
-| `data/lid_kalibrovane_hodnoty.csv` | Kalibrované parametry LID pro skladby 1–5 (Příloha 3) |
+| `code/01–04_*.py` | Scripts from Appendix 4 – convert GeoJSON (parcels, buildings) into sections of the SWMM input file (`[POLYGONS]`, `[INFILTRATION]`, `[SUBCATCHMENTS]`, `[SUBAREAS]`) |
+| `code/05_calibration_plot.py` | Plot of measured vs. simulated runoff (Plotly), Section 4.2.4 |
+| `data/lid_calibrated_parameters.csv` | Calibrated LID parameters for green-roof compositions 1–5 (Appendix 3) |
 
-Vstupní data (GeoJSON, měření DERIC, model SWMM) nejsou součástí repozitáře.
+Input data (GeoJSON, DERIC measurements, SWMM model) are not included. The scripts keep the
+original input file names and GeoJSON attribute names used in the thesis (e.g. `parcely_vyber.geojson`,
+`plocha` = area).
 
-## Struktura práce
-1. Úvod · 2. Cíl práce
-3. Teoretická část – klimatická změna, modrozelená infrastruktura, přehled opatření HDV
-4. Praktická část – vegetační střechy a měření DERIC, LID modul SWMM a kalibrace, aplikace na zájmovém území
-5. Závěr · 6. Summary
+## Thesis structure
+1. Introduction · 2. Objectives
+3. Theoretical part – climate change, blue-green infrastructure, overview of stormwater management measures
+4. Practical part – green roofs and DERIC measurements, SWMM LID module and calibration, application to the study area
+5. Conclusion · 6. Summary
 
-## Spuštění skriptů
+## Running the scripts
 ```bash
 pip install -r code/requirements.txt
-python code/01_geometrie_dilcich_povodi.py
+python code/01_subcatchment_geometry.py
 ```
 
-## Citace
-HAŠKA, Aleš. *Nakládání se srážkovými vodami v urbanizovaném území*. Brno, 2023. Diplomová práce.
-Vysoké učení technické v Brně, Fakulta stavební, Ústav vodního hospodářství obcí.
-Vedoucí doc. Ing. Jaroslav Raclavský, Ph.D.
+## Citation
+HAŠKA, Aleš. *Nakládání se srážkovými vodami v urbanizovaném území* [Rainwater Management in Urban Areas].
+Brno, 2023. Master's thesis. Brno University of Technology, Faculty of Civil Engineering,
+Institute of Municipal Water Management. Supervisor doc. Ing. Jaroslav Raclavský, Ph.D.

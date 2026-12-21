@@ -1,4 +1,4 @@
-vrstva,parametr,jednotka,EPA_doporuceni,skladba_1,skladba_2,skladba_3,skladba_4,skladba_5
+layer,parameter,unit,EPA_recommended,composition_1,composition_2,composition_3,composition_4,composition_5
 Surface layer,Berm Height,mm,,25,25,25,25,25
 Surface layer,Vegetation volume,-,,0.1,0.1,0.1,0.1,0.1
 Surface layer,Surface Roughness,-,,0.13,0.13,0.13,0.13,0.13
