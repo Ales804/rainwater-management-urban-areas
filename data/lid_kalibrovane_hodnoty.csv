@@ -1,0 +1,15 @@
+vrstva,parametr,jednotka,EPA_doporuceni,skladba_1,skladba_2,skladba_3,skladba_4,skladba_5
+Surface layer,Berm Height,mm,,25,25,25,25,25
+Surface layer,Vegetation volume,-,,0.1,0.1,0.1,0.1,0.1
+Surface layer,Surface Roughness,-,,0.13,0.13,0.13,0.13,0.13
+Surface layer,Surface Slope,-,,1,1,1,1,1
+Soil layer,Thickness,mm,,30,30,80,80,150
+Soil layer,Porosity,-,0.45-0.6,0.57-0.59,0.56-0.58,0.34-0.35,0.58-0.62,0.58-0.62
+Soil layer,Field Capacity,-,0.3-0.5,0.25-0.4,0.22-0.24,0.18-0.22,0.218-0.22,0.01-0.098
+Soil layer,Wilting Point,-,0.05-0.2,0.01-0.08,0.12-0.18,0.08-0.12,0.065-0.08,0.001-0.0195
+Soil layer,Conductivity,mm/h,1016-3556,300-570,320-568,870-1000,3000-3700,3750-3925
+Soil layer,Conductivity Slope,%,,52-74,53-62,55-65,15-25,15-25
+Soil layer,Suction Head,mm,50.8-101.6,55-60,48-55,42-48,19-22,18-22
+Drainage mat,Thickness,mm,,75,73,20,45,25
+Drainage mat,Void Fraction,-,0.2-0.4,0.5-0.6,0.1-0.2,0.1-0.2,0.4-0.5,0.1-0.2
+Drainage mat,Roughness,-,0.01-0.03,0.4-0.8,0.4-0.6,0.1,0.1,0.1
